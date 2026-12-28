@@ -4,175 +4,129 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ratul Ahmmed, motion designer</title>
-<meta name="description" content="Ratul Ahmmed is a motion designer. Product launch videos, SaaS videos and all kinds of motion content for companies.">
-<!-- the card people see when the link is shared -->
+<meta name="description" content="Product launch videos, SaaS videos and all kinds of motion content for companies.">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://mahtabahmmedratul-netizen.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ratul Ahmmed, motion designer">
 <meta property="og:description" content="Product launch videos, SaaS videos and all kinds of motion content for companies.">
 <meta property="og:url" content="https://mahtabahmmedratul-netizen.github.io/">
 <meta property="og:image" content="https://mahtabahmmedratul-netizen.github.io/media/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/picture.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@400;500&family=Wix+Madefor+Text:wght@400;500&display=swap">
-<link rel="icon" href="media/picture.jpg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="site.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="bar">
-  <a class="me" href="#top">Ratul Ahmmed</a>
-  <nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <a class="me" href="index.html">Ratul Ahmmed</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+  <nav id="nav"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="work.html">Work</a><a href="contact.html">Contact</a></nav>
 </header>
-<a class="pic" href="#top" tabindex="-1" aria-hidden="true"><img src="media/picture.jpg" width="760" height="760" alt=""></a>
 
-<main>
-  <!-- The showreel plays behind the headline, then settles into the Work section while you scroll. It is one and the same video. -->
-  <section class="hero" id="top" data-tint="#ffffff">
-    <div class="pin">
-      <button class="stage" data-film="showreel" aria-label="Watch the showreel">
-        <video data-src="showreel" data-still="17.2" loop></video>
-      </button>
-      <div class="shade"></div>
-      <div class="intro">
-        <h1>Motion design <br>for your <br class="s">product.</h1>
-        <p class="note">Launch videos, SaaS videos and all kinds of motion content for companies</p>
-      </div>
-      <div class="cap over">
-        <h2>Showreel</h2>
-        <p>The best moments from my videos, in half a minute.</p>
-        <button class="play" data-film="showreel">Watch showreel<span>0:32</span></button>
-      </div>
-    </div>
-    <span class="mark" id="work"></span>
+<main id="main">
+  <section class="hero">
+    <video class="back" data-src="showreel" muted loop playsinline preload="auto" poster="media/showreel.jpg" aria-hidden="true" tabindex="-1"></video>
+    <div class="shade"></div>
+    <div class="title"><h1>Ratul Ahmmed</h1><p>Motion designer</p></div>
   </section>
 
-  <div class="works">
-    <article class="film left" id="granola" data-tint="#e9f2c4">
-      <button class="shot" data-film="granola" aria-label="Watch the Granola video"><video data-src="granola" data-still="1.2"></video></button>
-      <div class="cap">
-        <h2>Granola</h2>
-        <p>An AI notepad that writes up the meeting while you talk. Unofficial concept.</p>
-        <button class="play" data-film="granola">Watch video<span>1:01</span></button>
-      </div>
-    </article>
-
-    <article class="film right" id="tripadvisor" data-tint="#d9f6dd">
-      <button class="shot" data-film="tripadvisor" aria-label="Watch the Tripadvisor video"><video data-src="tripadvisor" data-still="3"></video></button>
-      <div class="cap">
-        <h2>Tripadvisor</h2>
-        <p>Four days in Kyoto, planned from one typed sentence.</p>
-        <button class="play" data-film="tripadvisor">Watch video<span>0:37</span></button>
-      </div>
-    </article>
-
-    <article class="film left" id="lovable" data-tint="#f8dcf0">
-      <button class="shot" data-film="lovable" aria-label="Watch the Lovable video"><video data-src="lovable" data-still="3"></video></button>
-      <div class="cap">
-        <h2>Lovable</h2>
-        <p>One prompt becomes a working app, with your Google tools built in.</p>
-        <button class="play" data-film="lovable">Watch video<span>0:27</span></button>
-      </div>
-    </article>
-
-    <article class="film right" id="briefly" data-tint="#cbe3d5">
-      <button class="shot" data-film="briefly" aria-label="Watch the Briefly AI video"><video data-src="briefly" data-still="3"></video></button>
-      <div class="cap">
-        <h2>Briefly AI</h2>
-        <p>It reads the long document and hands you the short one.</p>
-        <button class="play" data-film="briefly">Watch video<span>0:30</span></button>
-      </div>
-    </article>
-  </div>
-
-  <!-- Cover photo, picture and name, set up like a profile. Both pictures are shown whole and unchanged. -->
-  <section class="about" id="about" data-tint="#ffffff">
-    <img class="cover" src="media/cover.webp" width="1920" height="1080" alt="Visual Artist. Editor, animator, motion designer.">
-    <div class="who">
-      <img class="face" src="media/picture.jpg" width="760" height="760" loading="lazy" alt="Ratul Ahmmed in blue and pink light, wearing Spider-Man glasses">
-      <div>
-        <h2>Ratul Ahmmed</h2>
-        <p>Motion designer</p>
-      </div>
-    </div>
-    <div class="words">
-      <p class="say">I take a product that is hard to explain and turn it into motion that people understand on the first watch. Real screens, real people, and slow, careful movement.</p>
-      <dl>
-        <div><dt>Product launch videos</dt><dd>Thirty to sixty seconds for the day your product goes live.</dd></div>
-        <div><dt>SaaS videos</dt><dd>What your software does and why it matters, shown with its real screens.</dd></div>
-        <div><dt>Motion content</dt><dd>Social posts, ads, and anything else your company wants to see move.</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="contact" id="contact" data-tint="#f7e9f1">
-    <h2>Need something in motion?</h2>
-    <div class="reach">
-      <div class="start">
-        <div class="person">
-          <img src="media/picture.jpg" width="760" height="760" loading="lazy" alt="">
-          <div><h3>Ratul Ahmmed</h3><p>Motion designer</p></div>
-        </div>
-        <p>Just a quick question? Email me or send me a DM on Instagram.</p>
-        <div class="acts">
-          <a class="play" href="mailto:mahtabahmmedratul@gmail.com">Email me</a>
-          <button class="copy" type="button" aria-live="polite">Copy address</button>
-        </div>
-        <dl>
-          <div><dt>Email</dt><dd><a class="address" href="mailto:mahtabahmmedratul@gmail.com">mahtabahmmedratul@gmail.com</a></dd></div>
-          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/ratulahmedar" target="_blank" rel="noopener">@ratulahmedar</a></dd></div>
-          <div><dt>X</dt><dd><a href="https://x.com/ratulahmeder" target="_blank" rel="noopener">@ratulahmeder</a></dd></div>
-        </dl>
-      </div>
-
-      <!-- The brief is written into an email in the visitor's own mail app. Nothing is stored or sent anywhere else. -->
-      <form class="brief">
-        <h3>Tell me about your project</h3>
-        <label>Your name<input name="Name" autocomplete="name" required></label>
-        <label>Your email<input name="Email" type="email" autocomplete="email" required></label>
-        <label>Company<input name="Company" autocomplete="organization"></label>
-        <label>Company website<input name="Website" inputmode="url" autocomplete="url"></label>
-        <label>What do you need?<select name="Needs">
-          <option>Product launch video</option><option>SaaS video</option><option>Social post or ad</option><option>Something else</option>
-        </select></label>
-        <label>What is ready so far?<select name="Ready so far">
-          <option>Just the idea</option><option>A script</option><option>A script and storyboard</option>
-        </select></label>
-        <label>Budget<input name="Budget" placeholder="A rough number is fine"></label>
-        <label>When do you need it?<input name="Deadline" placeholder="A date or a month"></label>
-        <label class="wide">About the project<textarea name="Project" rows="3" required placeholder="What does your product do, and what should people understand?"></textarea></label>
-        <label class="wide">Link to a video you like <span>(optional)</span><input name="Reference" inputmode="url"></label>
-        <div class="wide send">
-          <button class="play">Write the email</button>
-          <p class="after" role="status">Your email app opens with everything filled in.</p>
-          <button class="copy-brief" type="button" hidden>Copy the brief</button>
-        </div>
-      </form>
-    </div>
-    <video class="wave" data-src="wave-loop" loop aria-hidden="true"></video>
-  </section></main>
-
-<dialog class="player" aria-label="Video player">
-  <div class="wash"></div>
-  <div class="mover"><video class="full" playsinline></video></div>
-  <div class="ui">
-    <div class="top"><h2></h2><button class="close">Close</button></div>
-    <div class="frame"></div>
-    <div class="under">
-      <div class="ctl">
-        <button class="pp">Pause</button>
-        <input type="range" id="seek" min="0" max="1000" value="0" step="1" aria-label="Position in the video">
+  <section class="intro wrap section">
+    <span class="pill">What I do</span>
+    <h2 class="reveal">I turn software into motion that people understand.</h2>
+    <p>Launch videos, SaaS videos and motion content for companies.</p>
+    <div class="player idle" data-film="showreel" data-name="Showreel">
+      <video playsinline preload="none" poster="media/cover-showreel.jpg" aria-label="Showreel"></video>
+      <button class="start" type="button" aria-label="Play the showreel"></button><p class="tag-left" aria-hidden="true"><b>Showreel</b>Ratul Ahmmed</p><p class="tag-right" aria-hidden="true">0:32</p>
+      <button class="tap" type="button" hidden>Play with sound</button>
+      <div class="controls">
+        <button class="pp" type="button">Play</button>
+        <input class="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Position in the video">
         <span class="time">0:00</span>
-        <button class="snd">Mute</button>
-        <button class="fs">Full screen</button>
+        <button class="snd" type="button">Mute</button>
+        <button class="fs" type="button">Full screen</button>
       </div>
-      <p class="about-film"></p>
-      <button class="next"></button>
     </div>
-  </div>
-</dialog>
+  </section>
 
-<script src="script.js"></script>
+  <section class="facts wrap" aria-label="In short">
+    <div class="reveal"><b>30–60 s</b><p>The usual length of a launch video. Long enough to explain, short enough to finish.</p></div>
+    <div class="reveal"><b>1080p</b><p>Full HD picture, ready for your website, your social posts and your ads.</p></div>
+    <div class="reveal"><b>1</b><p>One designer on your project, from the script to the last frame.</p></div>
+    <div class="reveal"><b>4</b><p>Product videos to watch here, each one from beginning to end.</p></div>
+  </section>
+
+  <section class="works wrap section">
+    <span class="eyebrow">Selected videos</span>
+    <h2 class="wide">Recent work</h2>
+    <div class="grid three">
+      <a class="card reveal" href="granola.html" style="--tint:#e9f2c4">
+        <div class="cover"><video data-src="granola" data-from="23" muted playsinline preload="none" poster="media/card-granola.jpg" aria-hidden="true" tabindex="-1"></video><span class="arrow" aria-hidden="true"></span></div>
+        <div class="caption"><span class="eyebrow">Granola</span><h3>An AI notepad that writes up the meeting</h3><div class="tags"><span>SaaS</span><span>Unofficial concept</span></div></div>
+      </a>
+      <a class="card reveal" href="tripadvisor.html" style="--tint:#d9f6dd">
+        <div class="cover"><video data-src="tripadvisor" data-from="21" muted playsinline preload="none" poster="media/card-tripadvisor.jpg" aria-hidden="true" tabindex="-1"></video><span class="arrow" aria-hidden="true"></span></div>
+        <div class="caption"><span class="eyebrow">Tripadvisor</span><h3>Four days in Kyoto, planned from one sentence</h3><div class="tags"><span>Travel</span><span>Motion design</span></div></div>
+      </a>
+      <a class="card reveal" href="lovable.html" style="--tint:#f8dcf0">
+        <div class="cover"><video data-src="lovable" data-from="7.4" muted playsinline preload="none" poster="media/card-lovable.jpg" aria-hidden="true" tabindex="-1"></video><span class="arrow" aria-hidden="true"></span></div>
+        <div class="caption"><span class="eyebrow">Lovable</span><h3>One prompt becomes a working app</h3><div class="tags"><span>SaaS</span><span>Motion design</span></div></div>
+      </a>
+    </div>
+    <a class="all" href="work.html">See all work</a>
+  </section>
+
+  <div class="strip" aria-hidden="true"><div><img src="media/frame-01.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-02.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-03.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-04.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-05.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-06.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-07.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-08.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-09.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-10.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-11.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-12.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-01.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-02.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-03.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-04.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-05.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-06.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-07.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-08.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-09.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-10.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-11.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""><img src="media/frame-12.jpg" width="640" height="360" loading="lazy" decoding="async" alt=""></div></div>
+
+  <section class="steps wrap section">
+    <h2 class="reveal"><span>From the first idea</span> to the last frame.</h2>
+    <ol>
+      <li class="reveal"><span class="no">1</span><h3>Script</h3><p>First I learn what your product does and who it is for. Then we agree on the words. If you already have a script, I follow it.</p></li>
+      <li class="reveal"><span class="no">2</span><h3>Look</h3><p>You see one finished frame before anything else is made. Once you like it, the storyboard follows, one picture for every line.</p></li>
+      <li class="reveal"><span class="no">3</span><h3>Motion</h3><p>I finish one scene completely and show it to you. When it feels right, the rest of the video is made the same way.</p></li>
+    </ol>
+  </section>
+
+  <section class="faq wrap section">
+    <div>
+      <span class="pill blue">FAQ</span>
+      <h2>Good to know before we start.</h2>
+      <p>Something missing? <a href="contact.html">Just ask me.</a></p>
+    </div>
+    <div class="list">
+      <details name="faq"><summary><span>01</span>What kind of videos do you make?</summary><p>Product launch videos, SaaS videos, social posts and ads. Anything that helps people understand what your company makes.</p></details>
+      <details name="faq"><summary><span>02</span>What do you need from me to start?</summary><p>A few lines about your product and a link to it. If you have a script, a logo, brand colours or screens, send them too.</p></details>
+      <details name="faq"><summary><span>03</span>Do you help with the script?</summary><p>Yes. If you have a script, I follow it. If you only have an idea, we start with the words.</p></details>
+      <details name="faq"><summary><span>04</span>Can you use our own screens and brand?</summary><p>Yes, that is how I like to work. The video should look like your product, not like someone else’s.</p></details>
+      <details name="faq"><summary><span>05</span>Will I see the look before you animate?</summary><p>Yes. You see one finished frame first, then the storyboard. Animation starts when you are happy with both.</p></details>
+      <details name="faq"><summary><span>06</span>How much does a project cost?</summary><p>It depends on the length and on how much is ready. Write a rough budget in the brief and I will tell you what is possible with it.</p></details>
+      <details name="faq"><summary><span>07</span>How long does a project take?</summary><p>It depends on the length and on how quickly we agree on the script and the look. Tell me your date and I will say honestly if it works.</p></details>
+    </div>
+  </section>
+
+  <section class="cta wrap section reveal">
+    <span class="pill blue">Start a project</span>
+    <h2>Make your product easy to understand</h2>
+    <p>Tell me what it does and who it is for. I will show it in motion.</p>
+    <a class="button" href="contact.html">Write to me</a>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="cols">
+    <div class="sign"><img src="media/picture.jpg" width="760" height="760" loading="lazy" alt=""><p>Ratul Ahmmed<br>Motion designer</p></div>
+    <div class="links"><h2>Menu</h2><div class="two"><a href="index.html" aria-current="page">Home</a><a href="about.html">About</a><a href="work.html">Work</a><a href="contact.html">Contact</a></div></div>
+    <div class="links"><h2>Social media</h2><div><a href="https://www.instagram.com/ratulahmedar" target="_blank" rel="noopener">Instagram</a><a href="https://x.com/ratulahmeder" target="_blank" rel="noopener">X</a></div></div>
+    <div class="links"><h2>Email</h2><div><a href="mailto:mahtabahmmedratul@gmail.com">Write to me</a></div></div>
+  </div>
+  <p class="copy-line">© 2026 Ratul Ahmmed</p>
+</footer>
+
+<script src="site.js"></script>
 </body>
 </html>
